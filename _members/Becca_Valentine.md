@@ -19,9 +19,9 @@ Her research examines how tunneling and excavation behaviors vary across termite
 
 {% include section.html %}
 
-### Education:
+### Education
 
-- 2023 BA, Biology, Minot State University
+- B.A., Biology, Minot State University, 2023
 
 ### Presentations:
 

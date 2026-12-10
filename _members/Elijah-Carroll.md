@@ -22,10 +22,10 @@ Elijah combines field collection, individual marking, behavioral experiments, au
 
 {% include section.html %}
 
-### Education:
+### Education
 
-- 2023 MS, Entomology, Auburn University
-- 2021 BS, Organismal Biology, Auburn University
+- M.S., Entomology, Auburn University, 2023
+- B.S., Organismal Biology, Auburn University, 2021
 
 ### Publications:
 

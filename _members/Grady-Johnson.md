@@ -25,7 +25,7 @@ Ultimately the broader questions that interest him involve the question of how s
 
 ### Education
 
-- 2028 Psychology, Social Sciences, Auburn University
+- Bachelor's degree, Psychology, Social Sciences, Auburn University, expected graduation 2028
 
 
 ### Publications

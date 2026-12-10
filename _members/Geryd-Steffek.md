@@ -28,7 +28,7 @@ His research combines simulation, behavioral experiments, and quantitative analy
 
 ### Education
 
-- 2024, Biology, University of Wisconsin Oshkosh
+- B.S., Biology, University of Wisconsin Oshkosh, 2024
 
 ### Publications
 

@@ -33,10 +33,10 @@ His laboratory combines field natural history, behavioral experiments, automated
 - 2018-2020: JSPS Overseas Research Fellow, School of Life Sciences, Arizona State University
 - 2015-2018: JSPS Research Fellow DC1, Graduate School of Agriculture, Kyoto University
 
-### Education:
-- 2018 Ph.D. Graduate School of Agriculture, Kyoto University
-- 2015 MS Graduate School of Agriculture, Kyoto University
-- 2013 BS Department of Agriculture, Kyoto University
+### Education
+- Ph.D., Graduate School of Agriculture, Kyoto University, 2018
+- M.S., Graduate School of Agriculture, Kyoto University, 2015
+- B.S., Department of Agriculture, Kyoto University, 2013
 
 ### Selected awards
 

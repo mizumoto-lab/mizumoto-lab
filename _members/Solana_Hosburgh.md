@@ -8,9 +8,13 @@ description: Undergraduate Researcher 2025-
 
 Solana (Sol) Hosburgh is an undergraduate researcher in the Mizumoto Lab. She studies how environmental conditions, particularly light, influence tunneling behavior in two subterranean termite species.
 
-Her research combines termite experiments, standardized imaging, and computational analysis of tunnel architecture. Sol was selected as an Auburn Undergraduate Research Fellow in 2026 and presented her research at the Auburn University Research Symposium.
+Sol received the 2026–2027 Undergraduate Research Fellowship Award from the College of Agriculture and the Office of Undergraduate Research. For her fellowship project, she compares tunneling behavior across termite species found in Alabama.
 
 {% include section.html %}
+
+### Education
+
+- Bachelor's program, Applied Biotechnology, Auburn University, expected graduation fall 2026
 
 ### Presentations:
 

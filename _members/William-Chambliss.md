@@ -17,5 +17,5 @@ William received an Auburn University Honors College Research Fellowship Award i
 
 {% include section.html %}
 
-### Education:
-- Auburn University, B.S. in Computer Engineering (Expected 2027)  
+### Education
+- B.S., Computer Engineering, Auburn University, expected graduation 2027
